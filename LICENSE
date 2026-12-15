@@ -1,0 +1,43 @@
+# VEGA SDK STRICT SOURCE-AVAILABLE LICENCE (V2)
+
+Copyright (c) 2026 Jason Blasiak. All rights reserved.
+
+## 1. Source-available, not open source
+The Software's source code is made available for inspection, evaluation, and limited internal use. This is NOT an open-source licence. No rights are granted beyond those expressly stated below.
+
+## 2. Grant — what you MAY do
+Subject to full compliance with this licence, you may:
+(a) view, download, and run the Software for personal evaluation, research, and non-commercial internal use;
+(b) modify your own copy for that same non-commercial evaluation, provided all notices are preserved;
+(c) reproduce unmodified copies for others subject to this same licence.
+
+## 3. Restrictions — what you MAY NOT do
+You may NOT, without a separate signed written agreement from the copyright holder:
+(a) use the Software or any output, artifact, weight, model, card, or ledger produced by it for ANY commercial purpose, including paid services, products, or internal commercial tooling;
+(b) use the Software or its outputs to train, fine-tune, distill, or evaluate any model or system that implements, competes with, or replicates governance, attestation, evidence-chain, encapsulation, or commitment-sphere functionality;
+(c) create derivative works that implement any mechanism claimed or to be claimed in the copyright holder's patent applications, whether or not such applications are yet published;
+(d) circumvent, disable, alter, or probe to defeat any fail-closed gate, refusal path, verification step, or chain-stamping mechanism in the Software — any such attempt terminates this licence immediately;
+(e) redistribute modified versions, sublicense, or relicense the Software;
+(f) remove or obscure copyright, patent notice, provenance, or licence markings;
+(g) use the Software in safety-critical, legal, medical, or financial decision systems.
+
+## 4. Patent notice — no patent licence
+The Software may be covered by pending patent applications of the copyright holder. NO patent rights are granted, implied, or licensed by this licence, by distribution, or by any other act. All patent rights are expressly reserved.
+
+## 5. Termination
+Breach of any restriction terminates this licence automatically and retroactively as to the breaching party, without notice. Upon termination you must cease all use and destroy all copies and outputs.
+
+## 6. No warranty; limitation of liability
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY. The Software is fail-closed by design: undefined input is refused, never trusted; no behaviour is guaranteed beyond documented verified runs.
+
+## 7. Provenance and evidence chain
+Outputs of the Software are hash-committed. Users may verify provenance using the committed artifacts; users may NOT represent any output as independently verified unless an attestation from the copyright holder or an agreed independent body exists.
+
+## 8. Governing law
+This licence is governed by the laws of the State of Minnesota, USA, without regard to conflict-of-law principles.
+
+## 9. Attorney-review status
+This licence text was hardened on 2026-12-15 and is subject to counsel review before final adoption. Until counsel signs off, it replaces the prior draft text as the operative restrictive terms.
+
+---
+Contact for commercial or research licensing: jasonblasiak868@gmail.com

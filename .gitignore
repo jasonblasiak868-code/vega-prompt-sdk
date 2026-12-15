@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+ev_demo.jsonl
+.venv-lingua/
+bench/lingua_stdout.txt
+bench/lingua_stderr.txt

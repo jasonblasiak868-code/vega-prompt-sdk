@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vega-prompt-sdk"
+version = "0.1.0"
+description = "Pre-output prompt engineering: discard waste, find ambiguity, ask only what is needed, rebuild for cache hits, and score every step."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+tokens = ["tiktoken>=0.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

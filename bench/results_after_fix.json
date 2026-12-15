@@ -1,0 +1,198 @@
+{
+ "tag": "after_fix",
+ "token_counter": "tiktoken:cl100k_base",
+ "compression": {
+  "no-op": {
+   "token_reduction_pct": 0.0,
+   "must_keep_retained_pct": 100.0,
+   "ms_per_prompt": 0.06
+  },
+  "naive stopword strip": {
+   "token_reduction_pct": 25.3,
+   "must_keep_retained_pct": 92.8,
+   "ms_per_prompt": 0.1
+  },
+  "vega-prompt-sdk (waste only)": {
+   "token_reduction_pct": 30.2,
+   "must_keep_retained_pct": 100.0,
+   "ms_per_prompt": 0.22
+  },
+  "vega-prompt-sdk (full rebuild)": {
+   "token_reduction_pct": 7.3,
+   "must_keep_retained_pct": 100.0,
+   "ms_per_prompt": 0.3
+  }
+ },
+ "cache": {
+  "no-op": {
+   "cache_hit_rate_pct": 0.0,
+   "tokens_billed_fresh": 3464
+  },
+  "naive stopword strip": {
+   "cache_hit_rate_pct": 0.0,
+   "tokens_billed_fresh": 2898
+  },
+  "vega-prompt-sdk (rebuild, no canonical order)": {
+   "cache_hit_rate_pct": 5.0,
+   "tokens_billed_fresh": 3670
+  },
+  "vega-prompt-sdk (full rebuild)": {
+   "cache_hit_rate_pct": 46.4,
+   "tokens_billed_fresh": 2070
+  }
+ },
+ "ambiguity_dev": {
+  "vega-prompt-sdk": {
+   "precision": 1.0,
+   "recall": 0.96,
+   "f1": 0.98,
+   "accuracy": 0.98,
+   "false_alarms": 0,
+   "misses": 1
+  },
+  "baseline: never ask": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "accuracy": 0.5,
+   "false_alarms": 0,
+   "misses": 24
+  },
+  "baseline: always ask": {
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.67,
+   "accuracy": 0.5,
+   "false_alarms": 24,
+   "misses": 0
+  },
+  "baseline: ask if under 8 words": {
+   "precision": 0.86,
+   "recall": 0.75,
+   "f1": 0.8,
+   "accuracy": 0.81,
+   "false_alarms": 3,
+   "misses": 6
+  },
+  "baseline: ask if has it/this/that": {
+   "precision": 0.65,
+   "recall": 0.46,
+   "f1": 0.54,
+   "accuracy": 0.6,
+   "false_alarms": 6,
+   "misses": 13
+  }
+ },
+ "ambiguity_dev_detail": {
+  "missed": [
+   "Make the app faster."
+  ],
+  "false_alarms": []
+ },
+ "ambiguity_holdout": {
+  "vega-prompt-sdk": {
+   "precision": 1.0,
+   "recall": 0.9,
+   "f1": 0.95,
+   "accuracy": 0.95,
+   "false_alarms": 0,
+   "misses": 2
+  },
+  "baseline: never ask": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "accuracy": 0.5,
+   "false_alarms": 0,
+   "misses": 20
+  },
+  "baseline: always ask": {
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.67,
+   "accuracy": 0.5,
+   "false_alarms": 20,
+   "misses": 0
+  },
+  "baseline: ask if under 8 words": {
+   "precision": 0.86,
+   "recall": 0.9,
+   "f1": 0.88,
+   "accuracy": 0.88,
+   "false_alarms": 3,
+   "misses": 2
+  },
+  "baseline: ask if has it/this/that": {
+   "precision": 0.62,
+   "recall": 0.25,
+   "f1": 0.36,
+   "accuracy": 0.55,
+   "false_alarms": 3,
+   "misses": 15
+  }
+ },
+ "ambiguity_holdout_detail": {
+  "missed": [
+   "Make the presentation more engaging.",
+   "What's the best option?"
+  ],
+  "false_alarms": []
+ },
+ "ambiguity_set3_unbiased": {
+  "vega-prompt-sdk": {
+   "precision": 0.89,
+   "recall": 0.85,
+   "f1": 0.87,
+   "accuracy": 0.88,
+   "false_alarms": 2,
+   "misses": 3
+  },
+  "baseline: never ask": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "accuracy": 0.5,
+   "false_alarms": 0,
+   "misses": 20
+  },
+  "baseline: always ask": {
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.67,
+   "accuracy": 0.5,
+   "false_alarms": 20,
+   "misses": 0
+  },
+  "baseline: ask if under 8 words": {
+   "precision": 0.95,
+   "recall": 0.9,
+   "f1": 0.92,
+   "accuracy": 0.93,
+   "false_alarms": 1,
+   "misses": 2
+  },
+  "baseline: ask if has it/this/that": {
+   "precision": 0.5,
+   "recall": 0.25,
+   "f1": 0.33,
+   "accuracy": 0.5,
+   "false_alarms": 5,
+   "misses": 15
+  }
+ },
+ "ambiguity_set3_detail": {
+  "missed": [
+   "Write a poem that is both extremely long and very brief.",
+   "Find the best one.",
+   "Update the docs and then redo the diagrams and rename the modules and fix the tests and tag a release."
+  ],
+  "false_alarms": [
+   "List the planets of the solar system in order from the sun.",
+   "Convert this CSV row to JSON: name=Ana, age=31, city=Lisbon."
+  ]
+ },
+ "not_run": {
+  "LLMLingua / LLMLingua-2": "needs pip install + ~700MB model download: awaiting approval",
+  "DSPy, Anthropic prompt improver, OpenAI prompt optimizer, PromptPerfect": "need a paid model API or account: not scored"
+ }
+}
